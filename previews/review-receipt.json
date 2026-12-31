@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 153408,
-    "path": "\\\\?\\C:\\github\\poiesis\\reconciliation-place-promenade-canberra\\dist\\reconciliation-place-promenade-canberra.10d",
+    "path": "\\/?/<workspace>/poiesis\\reconciliation-place-promenade-canberra/dist\\reconciliation-place-promenade-canberra.10d",
     "sha256": "b773cfe0a5de84cbb3f417ff3834d173521ffab1c88b7db53459ccc1f1088fe4"
   },
   "textures": {
