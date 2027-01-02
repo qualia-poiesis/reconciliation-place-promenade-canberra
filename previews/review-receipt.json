@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 693440,
-    "path": "\\\\?\\C:\\github\\poiesis\\reconciliation-place-promenade-canberra\\dist\\reconciliation-place-promenade-canberra.10d",
+    "path": "reconciliation-place-promenade-canberra/dist/reconciliation-place-promenade-canberra.10d",
     "sha256": "5be47a28a7ea449cf1b37263e8c75b08063eb986f52add628dea6fc7fef85fab"
   },
   "textures": {
     "asset_key": "outputs/reconciliation-place-promenade-canberra.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\reconciliation-place-promenade-canberra\\dist\\reconciliation-place-promenade-canberra.hmc",
+    "hmc_path": "reconciliation-place-promenade-canberra/dist/reconciliation-place-promenade-canberra.hmc",
     "hmc_sha256": "83be56c1664cf354d9f454a6192c65048d5dbbff110333f8c5aef64245df74e1",
     "requested": 0,
     "resident": 0
