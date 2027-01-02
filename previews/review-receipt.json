@@ -2,21 +2,21 @@
   "projection": {
     "active_harmonic_order": 12,
     "bounds_max": [
-      183.75,
+      187.40870666503906,
       11.079999923706055,
-      183.75
+      187.40870666503906
     ],
     "bounds_min": [
-      -183.75,
-      0.0,
-      -183.75
+      -187.40870666503906,
+      -0.01589583232998848,
+      -187.40870666503906
     ],
     "camera_aspect": 1.0,
-    "camera_distance": 733.5421752929688,
+    "camera_distance": 748.1419067382812,
     "camera_fit_margin": 1.0800000429153442,
     "camera_target": [
       0.0,
-      5.539999961853027,
+      5.532052040100098,
       0.0
     ],
     "colors": "canonical-SurfaceReading",
@@ -42,9 +42,9 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "authored",
-    "requested_camera_distance": 733.5421752929688,
+    "requested_camera_distance": 748.1419067382812,
     "screen_space_ao_available": true,
     "screen_space_ao_radius_m": 0.05000000074505806,
     "screen_space_ao_samples": 12,
@@ -52,69 +52,74 @@
     "shadows_available": true,
     "tangents": "absent-renderer-derived",
     "texture_coordinates": "absent",
-    "triangle_count": 8848,
-    "vertex_count": 4512,
+    "triangle_count": 50016,
+    "vertex_count": 25096,
     "vertical_tan_half_fov": 0.4142135679721832
   },
   "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 153408,
-    "path": "\\/?/<workspace>/poiesis\\reconciliation-place-promenade-canberra/dist\\reconciliation-place-promenade-canberra.10d",
-    "sha256": "b773cfe0a5de84cbb3f417ff3834d173521ffab1c88b7db53459ccc1f1088fe4"
+    "bytes": 693440,
+    "path": "\\\\?\\C:\\github\\poiesis\\reconciliation-place-promenade-canberra\\dist\\reconciliation-place-promenade-canberra.10d",
+    "sha256": "5be47a28a7ea449cf1b37263e8c75b08063eb986f52add628dea6fc7fef85fab"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "asset_key": "outputs/reconciliation-place-promenade-canberra.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\poiesis\\reconciliation-place-promenade-canberra\\dist\\reconciliation-place-promenade-canberra.hmc",
+    "hmc_sha256": "83be56c1664cf354d9f454a6192c65048d5dbbff110333f8c5aef64245df74e1",
+    "requested": 0,
+    "resident": 0
   },
   "views": [
     {
-      "bytes": 174389,
-      "camera_distance_applied": 733.5421752929688,
-      "camera_distance_requested": 733.5421752929688,
+      "bytes": 673881,
+      "camera_distance_applied": 748.1419067382812,
+      "camera_distance_requested": 748.1419067382812,
       "camera_pitch": 0.2800000011920929,
       "camera_target": [
         0.0,
-        5.539999961853027,
+        5.532052040100098,
         0.0
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "5b4ce7d2391fa0abe6f2902ff27acf0ae5c9a095b44a7b4315e4298299a887e8",
-      "width": 2048
+      "height": 768,
+      "sha256": "05198fba684d40bf7169a374a62b432134e107d96b42e64d2d69fff22d7f1118",
+      "width": 768
     },
     {
-      "bytes": 126190,
-      "camera_distance_applied": 733.5421752929688,
-      "camera_distance_requested": 733.5421752929688,
+      "bytes": 667576,
+      "camera_distance_applied": 748.1419067382812,
+      "camera_distance_requested": 748.1419067382812,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        5.539999961853027,
+        5.532052040100098,
         0.0
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "2f6f7ac95160e2b519ed315f6516ad06a4ecafe7c9a6d15ea3d1f9efe0036db7",
-      "width": 2048
+      "height": 768,
+      "sha256": "d110ac695dcf92d0d23b2a5419994a71db6c396734200b0ae9df5b4adb7dab5a",
+      "width": 768
     },
     {
-      "bytes": 123458,
-      "camera_distance_applied": 733.5421752929688,
-      "camera_distance_requested": 733.5421752929688,
+      "bytes": 667158,
+      "camera_distance_applied": 748.1419067382812,
+      "camera_distance_requested": 748.1419067382812,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        5.539999961853027,
+        5.532052040100098,
         0.0
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "ee337bbe1e97f8310fb73bc33737937636915391e2bb2ce03833124a53c363c0",
-      "width": 2048
+      "height": 768,
+      "sha256": "8117af519bcd6d7a77eef469756316378d50c0914b5202b1b6d890e8b292d848",
+      "width": 768
     }
   ]
 }
